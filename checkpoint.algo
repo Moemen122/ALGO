@@ -12,7 +12,7 @@ BEGIN
     UNTIL (stri[i]=".")
     //count characters
     counter_char:=0
-    For i from 0 to str.length-1 do
+    For i from 0 to str.length-1  STEP step do
         IF (str[i]!= "" or str[i]!=".") THEN
             counter_char:=counter_char+1
         END_IF
@@ -21,7 +21,7 @@ BEGIN
 
 //COUNT WORDS
     counter_word:=1
-    For i from 0 to str.length-1 do
+    For i from 0 to str.length-1 STEP step do
         IF (str[i]=" " ) THEN
             counter_word:=counter_word+1
         END_IF
@@ -31,9 +31,10 @@ BEGIN
     write("number of words: " + integerToString(counter_word))
     //COUNT VOYELS 
     counter_voyel:=0
-    For i from 0 to str.length-1 do
+    For i from 0 to str.length-1 STEP step do
         IF (str[i]="a" or str[i]="e" or str[i]="i" or str[i]="o" or str[i]="u" or str[i]="A" or str[i]="E" or str[i]="I" or str[i]="O" or str[i]="U") THEN
             counter_voyel:=counter_voyel+1
         END_IF
+        write("number of voyels: " + integerToString(counter_voyel))    
      END_FOR
 END
