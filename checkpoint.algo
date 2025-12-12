@@ -1,0 +1,39 @@
+ALGORITHM chechpoint
+VAR
+    str:string;
+    i,counter_char,counter_word,counter_voyel:integer;
+    
+BEGIN
+    //read sentence char by char ends with '.'
+    REPEAT
+        write ("enter a character")
+        read (str[i])
+        i:=i+1
+    UNTIL (stri[i]=".")
+    //count characters
+    counter_char:=0
+    For i from 0 to str.length-1 do
+        IF (str[i]!= "" or str[i]!=".") THEN
+            counter_char:=counter_char+1
+        END_IF
+     END_FOR
+
+
+//COUNT WORDS
+    counter_word:=1
+    For i from 0 to str.length-1 do
+        IF (str[i]=" " ) THEN
+            counter_word:=counter_word+1
+        END_IF
+     END_FOR
+
+    write("number of characters: " + integerToString(counter_char))
+    write("number of words: " + integerToString(counter_word))
+    //COUNT VOYELS 
+    counter_voyel:=0
+    For i from 0 to str.length-1 do
+        IF (str[i]="a" or str[i]="e" or str[i]="i" or str[i]="o" or str[i]="u" or str[i]="A" or str[i]="E" or str[i]="I" or str[i]="O" or str[i]="U") THEN
+            counter_voyel:=counter_voyel+1
+        END_IF
+     END_FOR
+END
